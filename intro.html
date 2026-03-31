@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniGPA | Ethiopian Student GPA Calculator</title>
+    <link rel="stylesheet" href="css/intro_style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="icon">🎓</span>
+                <span class="logo-text">UniGPA</span>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#calculate">Calculate GPA</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="home" id="home">
+        <div class="container home-content">
+            <h1>Welcome to UniGPA</h1>
+            <p>The ultimate GPA calculation tool designed specifically for Ethiopian University and College students. Track your academic progress with ease.</p>
+            <button class="btn-main" id="heroBtn">Calculate Your GPA</button>
+        </div>
+    </section>
+
+    <section class="calculate" id="calculate">
+        <div class="container">
+            <h2 class="section-title">Select Your Institution Type</h2>
+            
+            <div class="main-selection">
+                <a href="GPA Calculator 2.0/University/index.html" class="card-btn">University</a>
+                <button class="card-btn" id="collegeToggle">College</button>
+            </div>
+
+            <div class="college-grid" id="collegeGrid">
+                <button class="college-item" onclick="window.location.href='GPA Calculator 2.0/College/Admas University'">Admas University</button>
+                <button class="college-item" onclick="window.location.href='GPA Calculator 2.0/College/St. Mary University'">St. Mary University</button>
+                <button class="college-item" onclick="window.location.href='GPA Calculator 2.0/College/Unity University'">Unity University</button>
+                <button class="college-item" onclick="window.location.href='GPA Calculator 2.0/College/Admas University'">Admas University</button>
+                <button class="college-item" onclick="window.location.href='GPA Calculator 2.0/College/Rift Valley University'">Rift Valley University</button>
+                <button class="college-item" onclick="window.location.href='GPA Calculator 2.0/College/Other Colleges'">Other Colleges <br><p class="small-text">(Follows standard grading standards)</p></button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <p>&copy; 2026 <strong>UniGPA</strong>. All rights reserved.</p>
+                <p>Developed by <a href="#" target="_blank" class = "admin-link">Nahom Aklil</a></p>
+            </div>
+            <div class="footer-right">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/intro_script.js"></script>
+</body>
+</html>

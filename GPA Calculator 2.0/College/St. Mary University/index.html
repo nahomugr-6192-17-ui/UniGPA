@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="gpaCalc" class="gpaCalc">
+        <h1>GPA CALCULATOR</h1>
+        <h3>St. Mary University</h3>
+        <div id="courseContainer">
+            <div class="course">
+                <label for="grade1">Course 1:</label>
+                <select class="grade input">
+                    <option value="">Select Grade</option>
+                    <option value="A+">A+</option>
+                    <option value="A">A</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B">B</option>
+                    <option value="B-">B-</option>
+                    <option value="C+">C+</option>
+                    <option value="C">C</option>
+                    <option value="C-">C-</option>
+                    <option value="D">D</option>
+                    <option value="F">F</option>
+                </select>
+                <select class="credit input">
+                    <option value="">Credit Hours</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select><br><br>
+            </div>
+        </div>
+
+            
+
+            <button id="calcBtn" onclick="calcBtn()">Calculate GPA</button>
+            <button id="addCourseBtn">Add Course</button>
+            <button id="clearBtn" onclick="clearInputs()">Clear All</button>
+            <p id="gpa-result" class="gpa-result"></p>
+    </div>
+    
+    <div class="popup" id="popup">
+        <div class="overlay"></div>
+        <div class="popup-content">
+            <h2>Your GPA is</h2>
+            <p></p>
+            <p id="resultDescription"></p>
+            <div class="controls" id="clearBtn2">
+                <button class="close">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
